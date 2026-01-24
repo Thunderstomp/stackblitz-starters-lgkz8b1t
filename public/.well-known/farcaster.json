@@ -1,0 +1,7 @@
+{
+  "name": "Pac-Man Game",
+  "description": "Classic arcade chomping in Warpcast – eat pellets, dodge ghosts!",
+  "icon_url": "https://i.imgur.com/1VJTgWL.jpeg",  // Change to your preferred Pac-Man icon direct link
+  "homepage_url": "https://stackblitzstarterslgkb1t-4cd2--3000--31fc58ec.local-credentialless.webcontainer.io",
+  "primary_category": "games"
+}
