@@ -1,0 +1,10 @@
+{
+    "redirects": [
+      {
+        "source": "/.well-known/farcaster.json",
+        "destination": "https://api.farcaster.xyz/miniapps/hosted-manifest/019beda8-4995-9440-94af-e2ad051d83ad",
+        "permanent": false,
+        "statusCode": 307
+      }
+    ]
+  }

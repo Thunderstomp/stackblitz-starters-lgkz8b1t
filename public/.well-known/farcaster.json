@@ -1,7 +1,7 @@
 {
-  "name": "Pac-Man Game",
-  "description": "Classic arcade chomping in Warpcast – eat pellets, dodge ghosts!",
-  "icon_url": "https://i.imgur.com/1VJTgWL.jpeg",  // Change to your preferred Pac-Man icon direct link
-  "homepage_url": "https://stackblitzstarterslgkb1t-4cd2--3000--31fc58ec.local-credentialless.webcontainer.io",
+  "name": "Pirate Catch",
+  "description": "Avoid being caught!",
+  "icon_url": "https://i.imgur.com/1VJTgWL.jpeg",  
+  "homepage_url": "https://stackblitz-starters-lgkz8b1t.vercel.app/",
   "primary_category": "games"
 }
